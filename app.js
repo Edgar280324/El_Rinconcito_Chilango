@@ -19,7 +19,7 @@ app.use(myConnection(mysql, {
 }, 'single')); // 'single' es recomendable para conexiones únicas
 
 // Rutas
-app.get('/', (req, res) => res.send('Hello World!'));
+app.get('/', (req, res) => res.send('El Rinconcito Chilango'));
 
 // Levantar el servidor
 const PORT = 8085;
